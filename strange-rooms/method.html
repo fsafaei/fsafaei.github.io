@@ -13,11 +13,11 @@
 <li><strong><span class="tag" data-tag="Hypothesis">Hypothesis</span></strong> It is a serious proposal with partial or mixed evidence.</li>
 <li><strong><span class="tag" data-tag="Speculative">Speculative</span></strong> It is our own reasoning, not yet tested.</li>
 </ul>
-<p>Statements marked &quot;ours&quot; are original to this project. Everything else comes from the literature and is cited.</p>
+<p>Statements marked &quot;ours&quot; are our own reasoning or calculation. That does not mean that nobody had the idea before. Where we know an earlier source, or where a proposal came from an AI model that reviewed the work, we try to say so. Everything else comes from the literature and is cited.</p>
 <h2 id="what-a-small-test-may-claim">What a small test may claim</h2><p>Every experiment so far ran in a very simplified world. So each one says how far from reality it is, and no number from a toy world is carried over to the real problem. A conclusion becomes a design decision only after it has been tested one level closer to reality or is backed by published work at scale.</p>
 <h2 id="three-ways-to-check-a-result">Three ways to check a result</h2><ul>
 <li><strong>Recompute.</strong> <code>uv run rooms verify</code> recomputes the published numbers, from the saved tables or by running the small scripts. It takes seconds.</li>
-<li><strong>Check the trail.</strong> <code>uv run rooms check</code> makes sure that every claim points to a test, every test has its record, and no script or table has changed since its hash was recorded.</li>
+<li><strong>Check the trail.</strong> <code>uv run rooms check</code> makes sure that every claim points to a test or names its source, every test has its record, and no script or table has changed since its hash was recorded.</li>
 <li><strong>Run it again.</strong> Each experiment page gives the command for a full run from scratch and how long it takes.</li>
 </ul>
 <p>Every update of the website runs the first two before anything goes online.</p>
