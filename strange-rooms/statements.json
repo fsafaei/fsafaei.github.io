@@ -660,7 +660,7 @@
 {"part": 44, "tag": "Hypothesis", "ours": true, "text": "What the steps can deliver is measurement"},
 {"part": 44, "tag": "Established", "ours": false, "text": "But the chance that all three are wrong at once rises from 0.8 to 10.4 percent"},
 {"part": 44, "tag": "Established", "ours": false, "text": "Behaviour alone never proves what a learner wants: several goals can fit the same behaviour even with unlimited data (Skalse et al. 2023, read as an abstract)"},
-{"part": 45, "tag": "Hypothesis", "ours": true, "text": "What can be tested is whether the order of learners in some declared families of worlds predicts their order in others"},
+{"part": 45, "tag": "Hypothesis", "ours": true, "text": "What can be tested is whether the order of learners it gives holds on other problems"},
 {"part": 45, "tag": "Established", "ours": false, "text": "The sum follows because the loss equals the entropy left after the history plus D"},
 {"part": 45, "tag": "Established", "ours": false, "text": "A split of this kind holds for every proper score, so also for the Brier score (Bröcker 2008 for the general principle)"},
 {"part": 45, "tag": "Established", "ours": false, "text": "A state with M possible values can never bring more than log₂ M bits"},
