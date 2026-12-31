@@ -707,5 +707,12 @@
 {"part": 47, "tag": "Hypothesis", "ours": true, "text": "The history of science looks more like inheritance plus testing"},
 {"part": 47, "tag": "Hypothesis", "ours": true, "text": "A reward measured in the world is not a neutral reward"},
 {"part": 47, "tag": "Supported", "ours": false, "text": "Even when only 2% of users could be manipulated, the models learned to find them and behaved well with everyone else"},
-{"part": 47, "tag": "Established", "ours": true, "text": "The time people have to correct a harm shrinks with every body that acts at once"}
+{"part": 47, "tag": "Established", "ours": true, "text": "The time people have to correct a harm shrinks with every body that acts at once"},
+{"part": 52, "tag": "Hypothesis", "ours": true, "text": "That there are three jobs is our way of dividing it, and nobody has shown that the list is complete"},
+{"part": 52, "tag": "Established", "ours": false, "text": "First statement. In the setting of Part 52, every system that reaches a certain average success above that of the best fixed behaviour carries, in what it finds out, in what it has available and in what it does, each time at least the least amount of information about the problem that this level of success requires, and that amount is more than zero"},
+{"part": 52, "tag": "Established", "ours": false, "text": "Second statement. In the setting of Part 52, if what is found out, what is available or what is done carries nothing about the problem, the best that is left is at most the average success of the best fixed behaviour, and exactly that if this behaviour is still possible"},
+{"part": 52, "tag": "Established", "ours": false, "text": "Choosing trials can matter very much. If trials only ask whether a setting lies at or below some point, ten of them always find one of 1,024 equally likely settings when each is chosen after the last answer, and find it in at most 11 of 1,024 cases when all are fixed beforehand"},
+{"part": 52, "tag": "Established", "ours": false, "text": "In some named problems, one job can partly pay for another"},
+{"part": 52, "tag": "Established", "ours": false, "text": "In fully visible, finite, unchanging worlds where every place can be reached from every other, and with choices without chance, whoever does well on all goals up to some length above one step contains approximate knowledge of what actions lead to (Richens et al. 2025)"},
+{"part": 52, "tag": "Established", "ours": false, "text": "In the small example of Part 52, better access to what was kept helps more while trials are wrong in up to 21% of cases, and another trial helps more from 22% to just below 50%, where a trial says nothing any more"}
 ]
