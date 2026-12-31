@@ -68,7 +68,7 @@
 {"part": 9, "tag": "Supported", "ours": false, "text": "Against it: chess players who trained with computers improved, but did not learn to exploit human mistakes (Gaessler and Piezunka 2023)"},
 {"part": 9, "tag": "Supported", "ours": false, "text": "A baseline given ideal information was better in all four"},
 {"part": 9, "tag": "Supported", "ours": false, "text": "A human-like description may help in the part that deals with people. Wynn, Sucholutsky and Griffiths found that learners which judge similarity as people do often learned human ratings better and generalised them better"},
-{"part": 10, "tag": "Supported", "ours": false, "text": "General agents must contain world models"},
+{"part": 10, "tag": "Supported", "ours": false, "text": "Under idealized assumptions, general agents contain world models"},
 {"part": 10, "tag": "Supported", "ours": false, "text": "World models now carry real agents"},
 {"part": 10, "tag": "Supported", "ours": false, "text": "Prediction can produce real world representations"},
 {"part": 10, "tag": "Supported", "ours": false, "text": "Good prediction does not guarantee the right model"},
